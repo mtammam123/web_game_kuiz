@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "prisma generate && next build",
-    "vercel-build": "prisma generate && prisma db push && tsx src/lib/seed-data.ts && next build",
+    "vercel-build": "prisma generate && prisma db push && next build",
     "start": "next start",
     "lint": "eslint"
   },
@@ -16,6 +16,7 @@
     "framer-motion": "^12.42.2",
     "jsonwebtoken": "^9.0.3",
     "next": "^16.2.11",
+    "pg": "^8.22.0",
     "prisma": "^6.6.0",
     "qrcode": "^1.5.4",
     "react": "^19.2.8",

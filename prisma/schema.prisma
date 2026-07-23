@@ -1,12 +1,12 @@
 // Prisma schema for Gema Akuntabilitas Quiz App
-// Provider: SQLite for development, switch to PostgreSQL for production
+// Provider: PostgreSQL (Supabase for production, local PostgreSQL for dev)
 
 generator client {
   provider = "prisma-client-js"
 }
 
 datasource db {
-  provider = "sqlite"
+  provider = "postgresql"
   url      = env("DATABASE_URL")
 }
 
