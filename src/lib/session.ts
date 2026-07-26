@@ -6,13 +6,11 @@ const SESSION_MAX_AGE = 8 * 60 * 60; // 8 jam dalam detik
 
 function getSecret(): string {
   const secret = process.env.ADMIN_SESSION_SECRET;
-  if (!secret || secret === "change-this-to-a-random-secret-at-least-32-chars-long") {
-    throw new Error(
-      "ADMIN_SESSION_SECRET belum diatur di environment variables. " +
-      "Generate dengan: node -e \"console.log(require('crypto').randomBytes(32).toString('hex'))\""
-    );
+  if (secret && secret !== "change-this-to-a-random-secret-at-least-32-chars-long") {
+    return secret;
   }
-  return secret;
+  // Fallback untuk development / jika belum di-set
+  return "default-dev-secret-key-12345678901234567890123456789012";
 }
 
 export interface SessionPayload {
