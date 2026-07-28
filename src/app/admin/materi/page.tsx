@@ -114,7 +114,7 @@ export default function AdminMateriPage() {
             <input
               value={form.judul}
               onChange={(e) => setForm({ ...form, judul: e.target.value })}
-              className="w-full h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+              className="w-full h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-700 focus:border-primary-700"
               required
             />
           </div>
@@ -123,7 +123,7 @@ export default function AdminMateriPage() {
             <textarea
               value={form.konten}
               onChange={(e) => setForm({ ...form, konten: e.target.value })}
-              className="w-full h-32 px-3 py-2 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+              className="w-full h-32 px-3 py-2 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-700 focus:border-primary-700"
               required
             />
           </div>
@@ -133,7 +133,7 @@ export default function AdminMateriPage() {
               <input
                 value={form.gambarUrl}
                 onChange={(e) => setForm({ ...form, gambarUrl: e.target.value })}
-                className="w-full h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+              className="w-full h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-700 focus:border-primary-700"
                 placeholder="https://..."
               />
             </div>
@@ -142,7 +142,7 @@ export default function AdminMateriPage() {
               <input
                 value={form.videoUrl}
                 onChange={(e) => setForm({ ...form, videoUrl: e.target.value })}
-                className="w-full h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                className="w-full h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-700 focus:border-primary-700"
                 placeholder="https://youtube.com/..."
               />
             </div>
@@ -153,7 +153,7 @@ export default function AdminMateriPage() {
               type="number"
               value={form.urutan}
               onChange={(e) => setForm({ ...form, urutan: parseInt(e.target.value) || 0 })}
-              className="w-full h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+              className="w-full h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-700 focus:border-primary-700"
             />
           </div>
           <div className="flex gap-3">
@@ -194,7 +194,7 @@ export default function AdminMateriPage() {
                   <td className="py-3 pr-4 font-medium">{m.judul}</td>
                   <td className="py-3 pr-4 text-gray-500 max-w-xs truncate">{m.konten}</td>
                   <td className="py-3 flex gap-2">
-                    <button onClick={() => editMateri(m)} className="text-blue-600 hover:underline text-sm">Edit</button>
+                    <button onClick={() => editMateri(m)} className="text-primary-700 hover:underline text-sm">Edit</button>
                     <button onClick={() => handleDelete(m.id)} className="text-red-600 hover:underline text-sm">Hapus</button>
                   </td>
                 </tr>

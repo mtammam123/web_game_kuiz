@@ -128,7 +128,7 @@ export default function AdminSoalPage() {
             <textarea
               value={form.pertanyaan}
               onChange={(e) => setForm({ ...form, pertanyaan: e.target.value })}
-              className="w-full h-24 px-3 py-2 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+              className="w-full h-24 px-3 py-2 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-700 focus:border-primary-700"
               required
             />
           </div>
@@ -143,7 +143,7 @@ export default function AdminSoalPage() {
                   onChange={(e) =>
                     setForm({ ...form, [`pilihan${huruf}`]: e.target.value })
                   }
-                  className="w-full h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                  className="w-full h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-700 focus:border-primary-700"
                   required
                 />
               </div>
@@ -157,7 +157,7 @@ export default function AdminSoalPage() {
                 onChange={(e) =>
                   setForm({ ...form, jawabanBenar: e.target.value as "A" | "B" | "C" | "D" })
                 }
-                className="h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                className="h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-700 focus:border-primary-700"
               >
                 <option value="A">A</option>
                 <option value="B">B</option>
@@ -171,7 +171,7 @@ export default function AdminSoalPage() {
                 type="number"
                 value={form.urutan}
                 onChange={(e) => setForm({ ...form, urutan: parseInt(e.target.value) || 0 })}
-                className="w-24 h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                className="w-24 h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-700 focus:border-primary-700"
               />
             </div>
           </div>
@@ -217,7 +217,7 @@ export default function AdminSoalPage() {
                     </span>
                   </td>
                   <td className="py-3 flex gap-2">
-                    <button onClick={() => editSoal(s)} className="text-blue-600 hover:underline text-sm">Edit</button>
+                    <button onClick={() => editSoal(s)} className="text-primary-700 hover:underline text-sm">Edit</button>
                     <button onClick={() => handleDelete(s.id)} className="text-red-600 hover:underline text-sm">Hapus</button>
                   </td>
                 </tr>

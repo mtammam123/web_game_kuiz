@@ -117,7 +117,7 @@ export default function AdminPengaturanPage() {
                   onChange={(e) =>
                     setSettings({ ...settings, jumlah_soal: e.target.value })
                   }
-                  className="w-full h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500"
+                  className="w-full h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-700"
                 />
               </div>
               <div>
@@ -132,7 +132,7 @@ export default function AdminPengaturanPage() {
                   onChange={(e) =>
                     setSettings({ ...settings, durasi_menit: e.target.value })
                   }
-                  className="w-full h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500"
+                  className="w-full h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-700"
                 />
               </div>
             </div>
@@ -147,7 +147,7 @@ export default function AdminPengaturanPage() {
                       acak_soal: e.target.checked ? "true" : "false",
                     })
                   }
-                  className="w-5 h-5 rounded border-gray-300 text-blue-600 focus:ring-blue-500"
+                  className="w-5 h-5 rounded border-gray-300 text-primary-700 focus:ring-primary-700"
                 />
                 <span className="text-sm font-medium text-gray-700">
                   Acak Soal
@@ -176,7 +176,7 @@ export default function AdminPengaturanPage() {
               value={qrUrl}
               onChange={(e) => setQrUrl(e.target.value)}
               placeholder="https://gema-akuntabilitas.vercel.app"
-              className="w-full h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500"
+                className="w-full h-10 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-700"
             />
           </div>
           <Button
@@ -200,7 +200,7 @@ export default function AdminPengaturanPage() {
             <a
               href={qrDataUrl}
               download="qr-landing-page.png"
-              className="inline-flex h-10 px-6 items-center justify-center rounded-full bg-blue-900 text-white font-semibold text-sm hover:bg-blue-800 transition-colors"
+              className="inline-flex h-10 px-6 items-center justify-center rounded-full bg-primary-800 text-white font-semibold text-sm hover:bg-primary-700 transition-colors"
             >
               Download PNG
             </a>

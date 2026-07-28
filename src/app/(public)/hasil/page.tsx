@@ -43,7 +43,11 @@ export default function HasilPage() {
 
   if (isLoading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-blue-900 to-blue-800">
+      <div
+        className="relative min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: "url('/background.png')" }}
+      >
+        <div className="absolute inset-0 bg-black/10 pointer-events-none" />
         <div className="flex flex-col items-center gap-3">
           <div className="w-8 h-8 border-4 border-white/30 border-t-white rounded-full animate-spin" />
           <p className="text-white/80 text-sm">Memuat hasil...</p>
@@ -54,7 +58,11 @@ export default function HasilPage() {
 
   if (error || !result) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-blue-900 to-blue-800">
+      <div
+        className="relative min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: "url('/background.png')" }}
+      >
+        <div className="absolute inset-0 bg-black/10 pointer-events-none" />
         <Card className="max-w-md text-center">
           <p className="text-red-600 mb-4">{error || "Data tidak ditemukan"}</p>
           <Button variant="primary" onClick={() => router.push("/")}>
@@ -66,13 +74,17 @@ export default function HasilPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-blue-900 via-blue-800 to-blue-700 py-12 px-4">
-      <div className="max-w-lg mx-auto">
+    <div
+      className="relative min-h-screen bg-cover bg-center bg-no-repeat py-12 px-4"
+      style={{ backgroundImage: "url('/background.png')" }}
+    >
+      <div className="absolute inset-0 bg-black/10 pointer-events-none" />
+      <div className="relative z-10 max-w-lg mx-auto">
         <div className="text-center mb-8">
           <h1 className="text-3xl font-bold text-white mb-2">
             Quiz Selesai!
           </h1>
-          <p className="text-blue-200">
+          <p className="text-primary-200">
             Berikut hasil pengerjaan quiz Anda
           </p>
         </div>
@@ -80,7 +92,7 @@ export default function HasilPage() {
         <Card padding="lg" className="text-center mb-6">
           {/* Nilai Utama */}
           <div className="mb-6">
-            <div className="text-6xl font-bold text-blue-900 mb-2">
+            <div className="text-6xl font-bold text-primary-800 mb-2">
               {result.nilaiAkhir}
             </div>
             <p className="text-gray-500 font-medium">Nilai Akhir</p>

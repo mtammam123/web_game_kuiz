@@ -38,7 +38,7 @@ export default function AdminDashboardPage() {
 
       {isLoading && (
         <div className="flex items-center gap-2 text-gray-500">
-          <div className="w-5 h-5 border-2 border-blue-500 border-t-transparent rounded-full animate-spin" />
+          <div className="w-5 h-5 border-2 border-primary-700 border-t-transparent rounded-full animate-spin" />
           Memuat data...
         </div>
       )}
@@ -53,7 +53,7 @@ export default function AdminDashboardPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           <Card>
             <p className="text-sm text-gray-500 mb-1">Total Peserta</p>
-            <p className="text-3xl font-bold text-blue-900">{stats.totalPeserta}</p>
+            <p className="text-3xl font-bold text-primary-800">{stats.totalPeserta}</p>
           </Card>
           <Card>
             <p className="text-sm text-gray-500 mb-1">Quiz Selesai</p>

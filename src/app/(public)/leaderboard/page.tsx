@@ -46,17 +46,21 @@ export default function LeaderboardPage() {
     if (rank === 1) return "bg-yellow-400 text-yellow-900"; // Gold
     if (rank === 2) return "bg-gray-300 text-gray-700";     // Silver
     if (rank === 3) return "bg-orange-300 text-orange-800"; // Bronze
-    return "bg-blue-100 text-blue-700";
+    return "bg-primary-100 text-primary-700";
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-blue-900 via-blue-800 to-blue-700 py-12 px-4">
-      <div className="max-w-2xl mx-auto">
+    <div
+      className="relative min-h-screen bg-cover bg-center bg-no-repeat py-12 px-4"
+      style={{ backgroundImage: "url('/background.png')" }}
+    >
+      <div className="absolute inset-0 bg-black/10 pointer-events-none" />
+      <div className="relative z-10 max-w-2xl mx-auto">
         <div className="text-center mb-8">
           <h1 className="text-3xl font-bold text-white mb-2">
             Papan Peringkat
           </h1>
-          <p className="text-blue-200">
+          <p className="text-primary-200">
             Peserta dengan nilai tertinggi
           </p>
         </div>
@@ -96,7 +100,7 @@ export default function LeaderboardPage() {
                       </p>
                     </div>
                     <div className="text-right flex-shrink-0">
-                      <p className="text-2xl font-bold text-blue-900">
+                      <p className="text-2xl font-bold text-primary-800">
                         {entry.nilai}
                       </p>
                       <p className="text-xs text-gray-400">

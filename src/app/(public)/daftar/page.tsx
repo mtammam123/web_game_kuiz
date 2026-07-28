@@ -33,7 +33,6 @@ export default function DaftarPage() {
   function handleChange(e: React.ChangeEvent<HTMLInputElement>) {
     const { name, value } = e.target;
     setForm((prev) => ({ ...prev, [name]: value }));
-    // Clear error saat user mengetik
     if (errors[name as keyof FormErrors]) {
       setErrors((prev) => ({ ...prev, [name]: undefined }));
     }
@@ -88,12 +87,16 @@ export default function DaftarPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-blue-900 via-blue-800 to-blue-700 py-12 px-4">
-      <div className="max-w-lg mx-auto">
+    <div
+      className="relative min-h-screen bg-cover bg-center bg-no-repeat py-12 px-4"
+      style={{ backgroundImage: "url('/background.png')" }}
+    >
+      <div className="absolute inset-0 bg-black/10 pointer-events-none" />
+      <div className="relative z-10 max-w-lg mx-auto">
         <h1 className="text-3xl font-bold text-white mb-2 text-center">
           Data Diri Peserta
         </h1>
-        <p className="text-blue-200 text-center mb-8">
+        <p className="text-primary-200 text-center mb-8">
           Isi data diri Anda sebelum memulai quiz.
         </p>
 

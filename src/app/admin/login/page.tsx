@@ -45,7 +45,7 @@ function LoginForm() {
   return (
     <Card padding="lg" className="w-full max-w-md">
       <div className="text-center mb-6">
-        <h1 className="text-2xl font-bold text-blue-900">Admin Login</h1>
+        <h1 className="text-2xl font-bold text-primary-800">Admin Login</h1>
         <p className="text-gray-500 text-sm mt-1">Masuk ke dashboard admin</p>
       </div>
 
@@ -91,10 +91,10 @@ export const dynamic = "force-dynamic";
 
 export default function AdminLoginPage() {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-blue-900 to-blue-800 px-4">
+    <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-primary-800 to-primary-700 px-4">
       <Suspense fallback={
         <Card padding="lg" className="w-full max-w-md text-center">
-          <div className="w-6 h-6 border-2 border-blue-500 border-t-transparent rounded-full animate-spin mx-auto" />
+          <div className="w-6 h-6 border-2 border-primary-700 border-t-transparent rounded-full animate-spin mx-auto" />
           <p className="text-gray-500 text-sm mt-2">Memuat...</p>
         </Card>
       }>

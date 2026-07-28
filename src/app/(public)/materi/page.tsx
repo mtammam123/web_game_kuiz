@@ -47,7 +47,11 @@ export default function MateriPage() {
 
   if (isLoading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-blue-900 to-blue-800">
+      <div
+        className="relative min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: "url('/background.png')" }}
+      >
+        <div className="absolute inset-0 bg-black/10 pointer-events-none" />
         <div className="flex flex-col items-center gap-3">
           <div className="w-8 h-8 border-4 border-white/30 border-t-white rounded-full animate-spin" />
           <p className="text-white/80 text-sm">Memuat materi...</p>
@@ -58,7 +62,11 @@ export default function MateriPage() {
 
   if (error) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-blue-900 to-blue-800">
+      <div
+        className="relative min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: "url('/background.png')" }}
+      >
+        <div className="absolute inset-0 bg-black/10 pointer-events-none" />
         <Card className="max-w-md text-center">
           <p className="text-red-600 mb-4">{error}</p>
           <Button variant="secondary" onClick={() => window.location.reload()}>
@@ -71,7 +79,11 @@ export default function MateriPage() {
 
   if (materiList.length === 0) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-blue-900 to-blue-800">
+      <div
+        className="relative min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: "url('/background.png')" }}
+      >
+        <div className="absolute inset-0 bg-black/10 pointer-events-none" />
         <Card className="max-w-md text-center">
           <p className="text-gray-600">Belum ada materi tersedia.</p>
         </Card>
@@ -80,12 +92,16 @@ export default function MateriPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-blue-900 via-blue-800 to-blue-700 py-12 px-4">
-      <div className="max-w-3xl mx-auto">
+    <div
+      className="relative min-h-screen bg-cover bg-center bg-no-repeat py-12 px-4"
+      style={{ backgroundImage: "url('/background.png')" }}
+    >
+      <div className="absolute inset-0 bg-black/10 pointer-events-none" />
+      <div className="relative z-10 max-w-3xl mx-auto">
         <h1 className="text-3xl font-bold text-white mb-2 text-center">
           Materi Pembelajaran
         </h1>
-        <p className="text-blue-200 text-center mb-8">
+        <p className="text-primary-200 text-center mb-8">
           Bacalah seluruh materi sebelum melanjutkan ke quiz.
         </p>
 
@@ -96,7 +112,7 @@ export default function MateriPage() {
               <Card key={materi.id}>
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex-1">
-                    <h2 className="text-xl font-semibold text-blue-900 mb-3">
+                    <h2 className="text-xl font-semibold text-primary-800 mb-3">
                       {materi.judul}
                     </h2>
                     <div className="prose prose-sm max-w-none text-gray-700 whitespace-pre-line">
@@ -134,7 +150,7 @@ export default function MateriPage() {
                     className={`flex items-center gap-2 text-sm font-medium transition-colors ${
                       sudahDibaca
                         ? "text-green-600"
-                        : "text-gray-500 hover:text-blue-600"
+                        : "text-gray-500 hover:text-primary-700"
                     }`}
                     aria-label={
                       sudahDibaca

@@ -58,7 +58,7 @@ export default function AdminPesertaPage() {
         <select
           value={filter}
           onChange={(e) => setFilter(e.target.value as FilterStatus)}
-          className="h-10 px-3 rounded-lg border border-gray-300 text-sm focus:ring-2 focus:ring-blue-500"
+          className="h-10 px-3 rounded-lg border border-gray-300 text-sm focus:ring-2 focus:ring-primary-700"
         >
           <option value="semua">Semua</option>
           <option value="selesai">Selesai</option>

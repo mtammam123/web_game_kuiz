@@ -24,9 +24,9 @@ export function Button({
 
   const variantStyles = {
     primary:
-      "bg-blue-900 text-white hover:bg-blue-800 focus:ring-blue-900 disabled:bg-blue-300",
+      "bg-primary-700 text-white hover:bg-primary-800 focus:ring-primary-700 disabled:bg-primary-300",
     secondary:
-      "bg-white text-blue-900 border border-blue-900 hover:bg-blue-50 focus:ring-blue-900 disabled:bg-gray-100 disabled:text-gray-400",
+      "bg-white text-primary-700 border border-primary-700 hover:bg-primary-50 focus:ring-primary-700 disabled:bg-gray-100 disabled:text-gray-400",
     danger:
       "bg-red-600 text-white hover:bg-red-700 focus:ring-red-600 disabled:bg-red-300",
   };

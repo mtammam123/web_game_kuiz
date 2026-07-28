@@ -17,7 +17,7 @@ export function Card({ children, className, padding = "md" }: CardProps) {
   return (
     <div
       className={clsx(
-        "bg-white rounded-xl shadow-md border border-gray-100",
+        "bg-white rounded-xl shadow-md border border-primary-100",
         paddingStyles[padding],
         className
       )}

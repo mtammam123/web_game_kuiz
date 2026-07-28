@@ -32,10 +32,10 @@ export function AdminLayout({ children }: AdminLayoutProps) {
   return (
     <div className="min-h-screen bg-gray-50 flex">
       {/* Sidebar */}
-      <aside className="w-64 bg-blue-900 text-white flex flex-col flex-shrink-0">
-        <div className="p-5 border-b border-blue-800">
+      <aside className="w-64 bg-primary-800 text-white flex flex-col flex-shrink-0">
+        <div className="p-5 border-b border-primary-700">
           <h1 className="text-lg font-bold">Admin Panel</h1>
-          <p className="text-blue-300 text-sm mt-1">Gema Akuntabilitas</p>
+          <p className="text-primary-200 text-sm mt-1">Gema Akuntabilitas</p>
         </div>
 
         <nav className="flex-1 p-4 space-y-1">
@@ -47,8 +47,8 @@ export function AdminLayout({ children }: AdminLayoutProps) {
                 href={item.href}
                 className={`block px-4 py-2.5 rounded-lg text-sm font-medium transition-colors ${
                   isActive
-                    ? "bg-blue-700 text-white"
-                    : "text-blue-200 hover:bg-blue-800 hover:text-white"
+                    ? "bg-primary-700 text-white"
+                    : "text-primary-200 hover:bg-primary-700 hover:text-white"
                 }`}
               >
                 {item.label}
@@ -57,10 +57,10 @@ export function AdminLayout({ children }: AdminLayoutProps) {
           })}
         </nav>
 
-        <div className="p-4 border-t border-blue-800">
+        <div className="p-4 border-t border-primary-700">
           <button
             onClick={handleLogout}
-            className="w-full px-4 py-2 rounded-lg text-sm font-medium text-blue-200 hover:bg-blue-800 hover:text-white transition-colors text-left"
+            className="w-full px-4 py-2 rounded-lg text-sm font-medium text-primary-200 hover:bg-primary-700 hover:text-white transition-colors text-left"
           >
             Logout
           </button>

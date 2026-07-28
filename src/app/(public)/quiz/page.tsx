@@ -168,7 +168,11 @@ export default function QuizPage() {
 
   if (isLoading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-blue-900 to-blue-800">
+      <div
+        className="relative min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: "url('/background.png')" }}
+      >
+        <div className="absolute inset-0 bg-black/10 pointer-events-none" />
         <div className="flex flex-col items-center gap-3">
           <div className="w-8 h-8 border-4 border-white/30 border-t-white rounded-full animate-spin" />
           <p className="text-white/80 text-sm">Menyiapkan quiz...</p>
@@ -179,7 +183,11 @@ export default function QuizPage() {
 
   if (error) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-blue-900 to-blue-800">
+      <div
+        className="relative min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: "url('/background.png')" }}
+      >
+        <div className="absolute inset-0 bg-black/10 pointer-events-none" />
         <Card className="max-w-md text-center">
           <p className="text-red-600 mb-4">{error}</p>
           <div className="flex gap-3 justify-center">
@@ -197,7 +205,11 @@ export default function QuizPage() {
 
   if (!quizState || quizState.soalList.length === 0) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-blue-900 to-blue-800">
+      <div
+        className="relative min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: "url('/background.png')" }}
+      >
+        <div className="absolute inset-0 bg-black/10 pointer-events-none" />
         <Card className="max-w-md text-center">
           <p className="text-gray-600 mb-4">Tidak ada soal tersedia.</p>
           <Button variant="primary" onClick={() => router.push("/")}>
@@ -216,8 +228,12 @@ export default function QuizPage() {
   const timerWarning = sisaWaktuDetik !== null && sisaWaktuDetik < 60;
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-blue-900 via-blue-800 to-blue-700 py-6 px-4">
-      <div className="max-w-2xl mx-auto">
+    <div
+      className="relative min-h-screen bg-cover bg-center bg-no-repeat py-6 px-4"
+      style={{ backgroundImage: "url('/background.png')" }}
+    >
+      <div className="absolute inset-0 bg-black/10 pointer-events-none" />
+      <div className="relative z-10 max-w-2xl mx-auto">
         {/* Header: Progress Bar & Timer */}
         <div className="flex items-center justify-between mb-4">
           <div className="flex-1 mr-4">
@@ -246,7 +262,7 @@ export default function QuizPage() {
 
         {/* Soal Card */}
         <Card padding="lg" className="mb-4">
-          <p className="text-sm text-blue-600 font-medium mb-2">
+          <p className="text-sm text-primary-700 font-medium mb-2">
             Pertanyaan {currentIndex + 1}
           </p>
           <h2 className="text-lg font-semibold text-gray-900 mb-6 leading-relaxed">
@@ -270,15 +286,15 @@ export default function QuizPage() {
                   disabled={isSubmitting || isAutoNext}
                   className={`w-full flex items-center gap-4 p-4 rounded-xl border-2 text-left transition-all ${
                     isSelected
-                      ? "border-blue-500 bg-blue-50 shadow-sm"
-                      : "border-gray-200 hover:border-blue-300 hover:bg-blue-50/50"
-                  } disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2`}
+                  ? "border-primary-700 bg-primary-50 shadow-sm"
+                      : "border-gray-200 hover:border-primary-300 hover:bg-primary-50/50"
+                  } disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus:ring-2 focus:ring-primary-700 focus:ring-offset-2`}
                   aria-label={`Pilihan ${key}: ${value}`}
                 >
                   <span
                     className={`flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold ${
                       isSelected
-                        ? "bg-blue-500 text-white"
+                        ? "bg-primary-700 text-white"
                         : "bg-gray-100 text-gray-600"
                     }`}
                   >
@@ -289,7 +305,7 @@ export default function QuizPage() {
                   </span>
                   {isSelected && (
                     <svg
-                      className="w-5 h-5 text-blue-500 flex-shrink-0"
+                      className="w-5 h-5 text-primary-700 flex-shrink-0"
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
